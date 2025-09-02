@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro</title>
+</head>
+<body>
+  <h1>Cadastro Aluno</h1>
+  <form action="index.html" method="post"></form>
+  <p>
+    <label for="name">Nome:</label>
+    <input type="text" id="name" name="nome_usuario">
+  </p>
+  <p>
+    <label for="age">Idade:</label>
+    <input type="number" id="age" name="idade_usuario">
+  </p>
+  <p>
+    <label for="file">Enviar Arquivo:</label>
+    <input type="file" name="arquivo_usuario" id="file">
+  </p>
+  <p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email_usuario">
+  </p>
+  <p>
+    <label for="password">Senha:</label>
+    <input type="password" id="password" name="senha_usuario">
+  </p>
+  <p>
+    <label for="birthdate">Data de Nascimento:</label>
+    <input type="date" name="data_de_nascimento_usuario" id="birthdate">
+  </p>
+  <p>
+    <label for="telephone">Telefone:</label>
+    <input type="tel" name="telefone_usuario" id="telephone" pattern="\(\d{2})\d{5,4}-\d{4}" placeholder="(XX) XXXXX-XXXX">
+  </p>
+  <p>
+    <label for="gender">Gênero::</label>
+    <input type="radio" name="genero_usuario" id="male">
+    <label for="male">Masculino</label>
+    <input type="radio" name="genero_usuario" id="female">
+    <label for="female">Feminino</label>
+  </p>
+  <p>
+    <label for="states">Estados:</label>
+    <select name="estados_usuario" id="states">
+      <option value="">Selecione um UF</option>
+      <option value="AC">Acre</option>
+      <option value="AL">Alagoas</option>
+      <option value="AP">Amapá</option>
+      <option value="AM">Amazonas</option>
+      <option value="BA">Bahia</option>
+      <option value="CE">Ceará</option>
+      <option value="DF">Distrito Federal</option>
+      <option value="ES">Espírito Santo</option>
+      <option value="GO">Goiás</option>
+      <option value="MA">Maranhão</option>
+      <option value="MT">Mato Grosso</option>
+      <option value="MS">Mato Grosso do Sul</option>
+      <option value="MG">Minas Gerais</option>
+      <option value="PA">Pará</option>
+      <option value="PB">Paraíba</option>
+      <option value="PR">Paraná</option>
+      <option value="PE">Pernambuco</option>
+      <option value="PI">Piauí</option>
+      <option value="RJ">Rio de Janeiro</option>
+      <option value="RN">Rio Grande do Norte</option>
+      <option value="RS">Rio Grande do Sul</option>
+      <option value="RO">Rondônia</option>
+      <option value="RR">Roraima</option>
+      <option value="SC">Santa Catarina</option>
+      <option value="SP">São Paulo</option>
+      <option value="SE">Sergipe</option>
+      <option value="TO">Tocantins</option>
+    </select>
+  </p>
+  <p>
+    <label for="message">Mensagem:</label>
+    <textarea name="mensagem" id="message" rows="5" cols="50"></textarea>
+  </p>
+  <p>
+    <input type="submit">
+  </p>
+</body>
+</html>
